@@ -12,7 +12,14 @@
       "distribution": "internal"
     },
     "production": {
-      "autoIncrement": true
+      "autoIncrement": true,
+
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://products-cart-3wyu.onrender.com/api"
+      },
+      "android": {
+        "buildType": "apk"
+      }
     }
   },
   "submit": {
