@@ -2,7 +2,7 @@ import axios from "axios";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
 const API_URL =
-  process.env.EXPO_PUBLIC_API_URL || "http://192.168.1.9:3000/api";
+  `${process.env.EXPO_PUBLIC_API_URL}/api` || "http://192.168.1.9:3000/api";
 console.log(API_URL);
 
 const api = axios.create({

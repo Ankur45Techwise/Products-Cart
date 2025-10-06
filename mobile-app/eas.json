@@ -15,7 +15,7 @@
       "autoIncrement": true,
 
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://products-cart-3wyu.onrender.com/api"
+        "EXPO_PUBLIC_API_URL": "https://products-cart-3wyu.onrender.com"
       },
       "android": {
         "buildType": "apk"
