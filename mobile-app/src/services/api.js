@@ -1,9 +1,9 @@
 import axios from "axios";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
-// Change this to your computer's IP address when testing on phone
-// For now, localhost works in emulator
-const API_URL = "http://192.168.1.9:3000/api";
+const API_URL =
+  process.env.EXPO_PUBLIC_API_URL || "http://192.168.1.9:3000/api";
+console.log(API_URL);
 
 const api = axios.create({
   baseURL: API_URL,
@@ -12,7 +12,6 @@ const api = axios.create({
   },
 });
 
-// Add token to requests automatically
 api.interceptors.request.use(
   async (config) => {
     const token = await AsyncStorage.getItem("token");
