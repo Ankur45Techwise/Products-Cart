@@ -1,4 +1,4 @@
-# Products Cart (Dermatouch)
+# Products Cart
 
 A full-stack e-commerce demo app for browsing skincare products, managing a cart, and placing orders. It consists of an Express.js REST API and an Expo (React Native) mobile app.
 
